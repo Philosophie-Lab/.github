@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Philosophie-Lab/.github/main/assets/philosophie-lab.png" width="112" height="112" alt="Philosophie Lab">
+</p>
+
 # What does it mean to be capable in the age of AI?
 
 Two people can use AI to produce equally convincing work. One spots a flawed assumption, challenges it, and revises the argument. The other accepts the first answer. What would we need to see to tell the difference?
